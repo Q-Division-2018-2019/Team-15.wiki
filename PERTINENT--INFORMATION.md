@@ -55,3 +55,37 @@ The Concept of the Autonomous Navigation System
 The robot moved forward and turned repeatedly around a rectangular work area. The main movement was described by a long straight path between the sides of the area. After the straight path had been determined, it was divided into sections by subgoals. The collection mechanism cleaned the section between the two subgoals on each straight path. When each subgoal was completed, the robot stopped temporarily and transferred the collected refuse to the collection box placed at the rear of the robot. Thus, the control followed an intermittent pattern.
 A mobile robot driven by open loop control cannot precisely follow a planned path when moving across uneven terrain such as a beach. This issue is mostly addressed using the odometric dead reckoning method; however, this method is only suitable for short distances because errors tend to accumulate over longer distances. By using closed loop control, “Hirottaro” was able to track its own location at each subgoal on the straight path and then correct its path when moving to the next subgoal. This allowed the robot to trace the planned path without any accumulation of error.
 
+![](https://user-images.githubusercontent.com/46948940/52179878-9322f500-2805-11e9-9e6d-e48c4380b54a.png)
+
+
+Garbage Collection Robot on the Beach using Wireless Communications 
+
+
+http://ipcbee.com/vol66/019-IEEA2014-A044.pdf
+
+
+This article presents the garbage collection robot on the beach using wireless communications. The robot is built on the caterpillar wheels, sizes 52x74x17 cm and the power is supplied from 12V 30Ah battery which is connected to 40W solar cells. The user can control a robot via a program developed from Visual Basic 2005 application based on Window XP. The commands from user are sent via bluetooth to PIC18F4550 for processing. In addition, it is also equipped with an IP camera with added pan/tilt capabilities which relays feedback information to the human operator via Ad-hoc system. The results of robot performances were found that the robot can move with an average speed of 0.5 meters per second on the sand via wireless communication and collect the big garbage with side 12.5 x 49 cm, for example, glass bottles, and plastic, etc. From the experimental results, it can clearly indicate that the proposed robot is superior to handle tasking conveniently, control capability, and operate environmentally friendly.
+ Keywords: robot, wireless communications, Ad-hoc network, garbage collecting robot, solar energy, PIC18F4550
+Power consumption :
+The primary source of power for the robot is the sealed lead acid battery (12V 30Ah). The voltage regulator (LM7805) is used to reduce the 12 Vdc from battery to 5 Vdc for supplying the microcontroller and IP wireless camera. Optoisolator is used to pass the signal from the microcontroller to drive the gate of the RFP50N that is used to drive the motor at 12Vdc. Forty watts of solar cell is used to charge the battery.
+
+Structural configuration :The structure of the robot is made of aluminums sizes 52x74x17 centimeters. The shovel of the robot width is 49 centimeters and the trash box in the robot sizes 35x36x40 centimeters.
+
+
+
+
+
+Wireless communication module  :   Bluetooth device class-2 USB dongles with a range of 10m and maximum output power as 25mW/4dBm is used to communicate between microcontroller and computer. Bluestrick on the robot is a Bluetooth Serial Port Profile device for wireless serial data communications via the Bluetooth radio system. It is a low cost, compact and easy to use this module. It can connect to the microcontroller via RS232 serial port.
+
+
+Module|specification|
+------|-------------|
+Power supply|12 V|
+Power consumptions|5V|
+Microcontroller|PIC18F4550|
+Programming language|C language|
+Display|LCD|
+Wheel control|DC motor|
+Camera|IL wireless camera|
+
+
