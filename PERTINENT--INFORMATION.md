@@ -91,3 +91,25 @@ Camera|IL wireless camera|
 
 
 
+![](https://user-images.githubusercontent.com/46948940/52180154-a3889f00-2808-11e9-90f6-3be29771261b.png)
+
+
+
+
+Automatic Garbage Collector :   
+
+
+https://www.researchgate.net/publication/325722275_IJSRST1737173_Designing_and_Modeling_of_Automatic_Garbage_Collector
+
+
+
+
+
+
+
+This research aims to design and make AGATOR (Automatic Garbage Collector), a rotor robot model as automatic garbage collector to counter accumulation of garbage in homes and offices. The method of implementation is design and construction. This method includes the identification of needs, analysis of the components required specifically, hardware and software engineering, developing, and testing. The test results obtain data by specification of AGATOR include MC 8051 and Bluetooth module with 5 V voltage and IC Driver with 12 V voltage Support devices of the robot are mechanical robot, robot control system, sensor system. Maximum load drives the garbage receptacle until 5 kg.
+
+
+
+
+
