@@ -1,9 +1,11 @@
 # Sprint 1
 Subsystem Name : Movement Of Bot
 # Fabrication Plan : 
-             The base of the system is made up of aluminum composite material chassie .Then four motor clamps were used to fix the two DC motors and two dummy shafts for two dummy wheels.These DC motors and dummy  shafts are fixed by using M3, M4 of 10 mm length.Then the DC motors are connected to the relay of four channel which is placed on chassie and it is insulated properly by acrylic sheet and then finally these are connected to the ardunio using male to female connector  and also single stand wire.
+
+The base of the system is made up of aluminum composite material chassie .Then four motor clamps were used to fix the two DC motors and two dummy shafts for two dummy wheels.These DC motors and dummy  shafts are fixed by using M3, M4 of 10 mm length.Then the DC motors are connected to the relay of four channel which is placed on chassie and it is insulated properly by acrylic sheet and then finally these are connected to the ardunio using male to female connector  and also single stand wire.
 
 # Program
+
 int in1=11,in2=12,in3=6,in4=7;
 char bval;
 
