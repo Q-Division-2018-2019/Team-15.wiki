@@ -8,61 +8,58 @@ The base of the system is made up of aluminum composite material chassie .Then f
 
 int in1=11,in2=12,in3=6,in4=7;
 char bval;
-void setup() {
+void setup() 
+{
 pinMode(in1,OUTPUT);
 pinMode(in2,OUTPUT);
 pinMode(in3,OUTPUT);
 pinMode(in4,OUTPUT);
 Serial.begin(9600);
-  // put your setup code here, to run once:
+// put your setup code here, to run once:
 
 }
 
-void loop() {
+void loop()
+ {
 
-   if(Serial.available())
+if(Serial.available())
 { 
-  bval=Serial.read();
-  Serial.println(bval); 
+ bval=Serial.read();
+ Serial.println(bval); 
 
-  if(bval=='0')
-  {
-  digitalWrite(8,LOW);
-  digitalWrite(9,HIGH);
-  digitalWrite(10,LOW);
-  digitalWrite(11,HIGH);
+if(bval=='0')
+ {
+ digitalWrite(8,LOW);
+ digitalWrite(9,HIGH);
+ digitalWrite(10,LOW);
+ digitalWrite(11,HIGH);
     
-  }
+ }
  
 if(bval=='1')
-  {
-  digitalWrite(8,HIGH);
-  digitalWrite(9,LOW);
-  digitalWrite(10,HIGH);
-  digitalWrite(11,LOW);
-    
-  }
-
-  if(bval=='2')
-  {
-  digitalWrite(8,LOW);
-  digitalWrite(9,HIGH);
-  digitalWrite(10,LOW);
-  digitalWrite(11,LOW);
-    
-  }
-
-if(bval=='3')
-  {
-  digitalWrite(8,LOW);
-  digitalWrite(9,LOW);
-  digitalWrite(10,LOW);
-  digitalWrite(11,HIGH);
-    
-  }
+{
+digitalWrite(8,HIGH);
+digitalWrite(9,LOW);
+digitalWrite(10,HIGH);
+digitalWrite(11,LOW);
 }
-  // put your main code here, to run repeatedly:
 
+if(bval=='2')
+{
+digitalWrite(8,LOW);
+digitalWrite(9,HIGH);
+digitalWrite(10,LOW);
+digitalWrite(11,LOW);
+}
+if(bval=='3')
+{
+digitalWrite(8,LOW);
+digitalWrite(9,LOW);
+digitalWrite(10,LOW);
+digitalWrite(11,HIGH);
+}
+}
+// put your main code here, to run repeatedly:
 }
 
 
